@@ -1,0 +1,15 @@
+# Python / Flask
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+instance/
+.env
+
+# Node.js
+node_modules/
+build/
+dist/
+npm-debug.log
+yarn-error.log
